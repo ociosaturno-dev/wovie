@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: Erick Meza <emezzza@icloud.com>\n"
+"Language-Team: Webssi <emezzza@icloud.com>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=iso-8859-1\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 1.5.7\n"
+
+msgid "Page not found"
+msgstr "No se encuentra pagina"
+
+msgid "All rights reserved"
+msgstr ""
+
+msgid "Recommended Movies"
+msgstr ""
+
+msgid "Most Watched"
+msgstr ""
+
+msgid "Latest movies added"
+msgstr ""
+
+msgid "Movies online free"
+msgstr ""
+
+msgid "No content available"
+msgstr ""
+
+msgid "Sorry, there are no available content"
+msgstr ""
+
+msgid "Information"
+msgstr ""
+
+msgid "Trailer"
+msgstr ""
+
+msgid "Reviews"
+msgstr ""
+
+msgid "Original title"
+msgstr ""
+
+msgid "Duration"
+msgstr ""
+
+msgid "Year"
+msgstr ""
+
+msgid "minutes."
+msgstr ""
+
+msgid "Director"
+msgstr ""
+
+msgid "Script"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Cast"
+msgstr ""
+
+msgid "Synopsis of"
+msgstr ""
+
+msgid "Criticism and comments"
+msgstr ""
+
+msgid "Movies"
+msgstr ""
+
+msgid "Search.."
+msgstr ""
+
+msgid "More movies"
+msgstr ""
+
+msgid "Edit"
+msgstr ""
+
+msgid "Genre"
+msgstr ""
+
+msgid "Rating"
+msgstr ""
+
+msgid "ago"
+msgstr ""
